@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Pig Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <img src="imgs/dice-1.png" alt="dice" class="dices hidden" id="dice1" />
+      <img src="imgs/dice-2.png" alt="dice" class="hidden dices" id="dice2" />
+      <img src="imgs/dice-3.png" alt="dice" class="hidden dices" id="dice3" />
+      <img src="imgs/dice-4.png" alt="dice" class="hidden dices" id="dice4" />
+      <img src="imgs/dice-5.png" alt="dice" class="hidden dices" id="dice5" />
+      <img src="imgs/dice-6.png" alt="dice" class="hidden dices" id="dice6" />
+      <input type="button" value="New Game" id="newGame" />
+      <input type="button" value="Roll Dice" id="dice" />
+      <input type="button" value="Hold" id="hold" />
+      <div class="left current">
+        <h1 class="title">PLAYER 1</h1>
+        <h1 class="fullScore" id="fixedScoreText1">0</h1>
+        <div class="currentScoreBox">
+          <p>current</p>
+          <h1 class="currentScore" id="currentScore1">0</h1>
+        </div>
+      </div>
+      <div class="centerLine"></div>
+      <div class="right">
+        <h1 class="title">PLAYER 2</h1>
+        <h1 class="fullScore" id="fixedScoreText2">0</h1>
+        <div class="currentScoreBox">
+          <p>current</p>
+          <h1 class="currentScore" id="currentScore2">0</h1>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
